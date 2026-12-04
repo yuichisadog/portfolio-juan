@@ -1,86 +1,272 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YCZJ3N8ZMM"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-YCZJ3N8ZMM');
-  </script>
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f0e9">
   <title>Consultoria em mídia paga e mensuração | Juan Santos Oliveira</title>
   <meta name="description" content="Consultoria em mídia paga e mensuração: diagnóstico de campanhas, organização de eventos de conversão e leitura de dados com Google Ads, Meta Ads, GA4 e GTM.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <style>
-    :root{--navy:#111b34;--ink:#040d25;--text:#202f36;--muted:#707989;--bg:#f4f3f6;--blue:#2b6db6;--green:#00c69a}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}
-    body{margin:0;background:var(--bg);font-family:Montserrat,"DM Sans",Arial,sans-serif;color:var(--text);font-size:16px}
-    a{color:inherit;text-decoration:none}
-    a:focus-visible{outline:3px solid #2a83de;outline-offset:4px}
-    header{background:var(--navy);color:#fff}
-    .header-inner{max-width:1280px;margin:auto;min-height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 44px;gap:24px}
-    .brand{font-weight:900;font-size:25px;letter-spacing:-.04em;white-space:nowrap}
-    .brand span{font-weight:600;font-size:12px;color:#abb4c8;letter-spacing:0;margin-left:6px}
-    .nav{display:flex;align-items:center;gap:32px;font-size:13px;font-weight:700}
-    .nav a:hover{color:#338fe9}.nav .cta{color:#45adf6}
-    main{max-width:1280px;margin:auto}
-    .hero{background:#fff;padding:56px 44px 64px}
-    .back{display:inline-block;font-size:13px;font-weight:700;color:#276ab0;margin-bottom:28px}
-    .back:hover{color:#2167ae;text-decoration:underline}
-    .hero h1{font-size:clamp(32px,4vw,46px);line-height:1.1;color:var(--ink);font-weight:800;letter-spacing:-.035em;margin:0 0 18px;max-width:760px}
-    .hero p{max-width:620px;font-size:16px;line-height:1.65;color:#596577;margin:0}
-    .section{padding:68px 44px}
-    .section.white{background:#fff}
-    .label{font-size:15px;color:#939bab;font-weight:800;text-transform:uppercase;margin:0 0 30px}
-    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
-    .card{border-top:3px solid var(--blue);padding-top:16px}
-    .card:nth-child(2){border-color:var(--green)}.card:nth-child(3){border-color:var(--navy)}
-    .card h3{font-size:19px;line-height:1.25;margin:0 0 10px;color:var(--ink)}
-    .card p{font-size:14px;line-height:1.6;color:#626d7e;margin:0}
-    .steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
-    .steps li{counter-increment:s;font-size:14px;line-height:1.6;color:#626d7e}
-    .steps li::before{content:"0" counter(s);display:block;font-size:26px;font-weight:800;color:var(--blue);margin-bottom:6px}
-    .steps strong{display:block;color:var(--ink);font-size:16px;margin-bottom:4px}
-    .note{max-width:720px;font-size:14px;line-height:1.7;color:#596577;margin:0}
-    .contact{background:var(--navy);color:#fff;padding:68px 44px}
-    .contact h2{font-size:clamp(28px,3.2vw,40px);line-height:1.15;margin:0 0 14px;font-weight:800;letter-spacing:-.03em}
-    .contact p{max-width:560px;line-height:1.6;color:#c3cbdc;margin:0 0 26px}
-    .button{display:inline-block;background:#2a83de;color:#fff;font-weight:700;font-size:14px;padding:14px 24px;border-radius:8px}
-    .button:hover{background:#338fe9}
-    .button.secondary{background:transparent;border:1px solid #63738e;margin-left:10px}
-    footer{max-width:1280px;margin:auto;padding:28px 44px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
-    footer a:hover{color:#2167ae}footer span a{margin-left:18px}
-    @media(max-width:860px){
-      .header-inner,.hero,.section,.contact,footer{padding-left:22px;padding-right:22px}
-      .nav{gap:16px}.nav a:not(.cta){display:none}
-      .grid,.steps{grid-template-columns:1fr}
-      .button.secondary{margin:12px 0 0}
+    :root {
+      --paper: #f3f0e9;
+      --paper-2: #e9e4d9;
+      --ink: #1b1a17;
+      --ink-soft: #3b3933;
+      --muted: #5f5b52;
+      --rule: #c9c2b2;
+      --rule-strong: #1b1a17;
+      --accent: #8f2d0f;
+      --serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+      --sans: 'Hanken Grotesk', -apple-system, 'Segoe UI', sans-serif;
+      --max: 1120px;
+      --gutter: clamp(20px, 4vw, 48px);
     }
-  @media(max-width:600px){.header-inner{gap:8px}.brand{font-size:18px}.brand span{display:none}.nav{gap:8px;font-size:12px}}
-  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#f5f5f7;color:#1d1d1f}header{background:#202022}.hero,.section.white{background:#f5f5f7}.hero h1,.card h3,.steps strong,.contact h2{color:#1d1d1f}.hero p,.card p,.steps li,.note{color:#515156}.label{color:#515156}.card,.card:nth-child(2),.card:nth-child(3){border-color:#c7c7cc}.steps li::before,.back{color:#0066cc}.contact{background:#e8e8ed;color:#1d1d1f}.contact p{color:#515156}.button{background:#0066cc;border-radius:999px}.button.secondary{color:#0066cc;border-color:#86868b}.nav .cta{color:#b9ddff}footer{background:#202022;color:#dedee0;max-width:none}.brand span{color:#d1d1d6}@media(max-width:600px){footer span a{margin:0 16px 0 0}}</style>
-<link rel="canonical" href="https://yuichisadog.github.io/portfolio-juan/consultoria.html">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="pt_BR">
-<meta property="og:site_name" content="Juan Santos Oliveira">
-<meta property="og:title" content="Consultoria em mídia paga e mensuração | Juan Santos Oliveira">
-<meta property="og:description" content="Consultoria em mídia paga e mensuração: diagnóstico de campanhas, organização de eventos de conversão e leitura de dados com Google Ads, Meta Ads, GA4 e GTM.">
-<meta property="og:url" content="https://yuichisadog.github.io/portfolio-juan/consultoria.html">
-<meta property="og:image" content="https://yuichisadog.github.io/portfolio-juan/assets/mensuracao.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta property="og:image:width" content="1000">
-<meta property="og:image:height" content="562">
-<meta property="og:image:alt" content="Ilustracao conceitual de mensuracao">
-<meta name="twitter:title" content="Consultoria em mídia paga e mensuração | Juan Santos Oliveira">
-<meta name="twitter:description" content="Consultoria em mídia paga e mensuração: diagnóstico de campanhas, organização de eventos de conversão e leitura de dados com Google Ads, Meta Ads, GA4 e GTM.">
-<meta name="twitter:image" content="https://yuichisadog.github.io/portfolio-juan/assets/mensuracao.jpg">
-<meta name="twitter:image:alt" content="Ilustracao conceitual de mensuracao">
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 17px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; }
+    a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    a:focus-visible, summary:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 500; margin: 0; color: var(--ink); }
+    .container, .header-inner, .footer-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding-left: var(--gutter);
+      padding-right: var(--gutter);
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--paper);
+      border-bottom: 1px solid var(--rule-strong);
+    }
+    .header-inner {
+      min-height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .brand {
+      font-family: var(--serif);
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .brand span {
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-left: 10px;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .nav a { text-decoration: none; padding: 10px 0; }
+    .nav a:hover { text-decoration: underline; }
+    .nav .cta {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+    }
+
+    .menu { display: none; position: relative; }
+    .menu summary {
+      cursor: pointer;
+      list-style: none;
+      font-size: 14px;
+      font-weight: 600;
+      min-width: 44px;
+      min-height: 44px;
+      padding: 0 4px;
+      display: grid;
+      place-items: center;
+      text-decoration: underline;
+    }
+    .menu summary::-webkit-details-marker { display: none; }
+    .menu .nav {
+      position: absolute;
+      right: 0;
+      top: 48px;
+      width: 240px;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0;
+      padding: 8px 16px;
+      background: var(--paper);
+      border: 1px solid var(--rule-strong);
+    }
+    .menu .nav a { padding: 12px 0; border-bottom: 1px solid var(--rule); }
+    .menu .nav a:last-child { border-bottom: 0; }
+
+    /* Buttons: text-first, square */
+    .button {
+      display: inline-flex;
+      align-items: center;
+      min-height: 46px;
+      padding: 10px 22px;
+      font-family: var(--sans);
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--paper) !important;
+      background: var(--ink);
+      border: 1px solid var(--ink);
+      border-radius: 0;
+      text-decoration: none !important;
+      cursor: pointer;
+      transition: background 160ms ease, color 160ms ease;
+    }
+    .button:hover { background: var(--accent); border-color: var(--accent); }
+    .button.secondary, .button.secondary-contact {
+      background: transparent;
+      color: var(--ink) !important;
+      border-color: var(--ink);
+    }
+    .button.secondary:hover, .button.secondary-contact:hover {
+      background: var(--ink);
+      color: var(--paper) !important;
+    }
+
+    /* Labels */
+    .section-kicker, .eyebrow, .label {
+      display: block;
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 14px;
+    }
+
+    footer { border-top: 1px solid var(--rule-strong); padding: 28px 0 36px; font-size: 14px; color: var(--muted); }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+    footer a { color: var(--ink); }
+    .footer-links { display: flex; gap: 24px; }
+    footer span a { margin-left: 24px; }
+
+    @media (max-width: 720px) {
+      body { font-size: 16px; }
+      .brand span { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; animation: none !important; }
+    }
+
+    .hero { padding: clamp(48px, 7vw, 88px) 0 clamp(40px, 6vw, 72px); border-bottom: 1px solid var(--rule-strong); }
+    .back { display: inline-block; font-size: 14px; font-weight: 700; color: var(--accent); margin-bottom: 32px; }
+    .hero h1 { font-size: clamp(40px, 6.2vw, 76px); line-height: 1.04; letter-spacing: -0.025em; max-width: 14ch; margin-bottom: 24px; }
+    .hero p { font-family: var(--serif); font-size: clamp(20px, 2.2vw, 24px); line-height: 1.5; color: var(--ink-soft); max-width: 58ch; margin: 0; }
+    .section { padding: clamp(48px, 7vw, 88px) 0; border-bottom: 1px solid var(--rule); }
+    .section.alt { background: var(--paper-2); }
+    .section .container { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 24px clamp(24px, 5vw, 56px); }
+    .section .label { margin-top: 6px; }
+    .grid { border-top: 1px solid var(--rule-strong); }
+    .card { padding: 24px 0; border-bottom: 1px solid var(--rule); display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 8px 32px; }
+    .card h3 { font-size: 26px; line-height: 1.2; }
+    .card p { margin: 0; color: var(--ink-soft); }
+    .steps { list-style: none; margin: 0; padding: 0; counter-reset: s; border-top: 1px solid var(--rule-strong); }
+    .steps li { counter-increment: s; display: grid; grid-template-columns: 56px minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 8px 24px; padding: 22px 0; border-bottom: 1px solid var(--rule); color: var(--ink-soft); }
+    .steps li::before { content: counter(s, decimal-leading-zero); font-family: var(--serif); font-size: 24px; color: var(--accent); line-height: 1.2; }
+    .steps strong { font-family: var(--serif); font-size: 24px; font-weight: 500; color: var(--ink); line-height: 1.2; }
+    .note { margin: 0; font-family: var(--serif); font-size: clamp(19px, 2vw, 22px); line-height: 1.6; color: var(--ink-soft); max-width: 60ch; }
+    .contact { padding: clamp(48px, 7vw, 88px) 0; }
+    .contact-box { border-top: 1px solid var(--rule-strong); padding-top: 36px; }
+    .contact h2 { font-size: clamp(32px, 4.4vw, 52px); line-height: 1.08; margin-bottom: 14px; }
+    .contact p { color: var(--ink-soft); margin: 0 0 24px; max-width: 48ch; }
+    .contact .button { margin: 0 10px 10px 0; }
+
+    @media (max-width: 860px) {
+      .nav a:not(.cta) { display: none; }
+      .section .container { grid-template-columns: 1fr; }
+      .card { grid-template-columns: 1fr; }
+      .steps li { grid-template-columns: 44px 1fr; }
+      .steps li strong { grid-column: 2; }
+      .steps li { display: block; position: relative; padding-left: 52px; }
+      .steps li::before { position: absolute; left: 0; top: 22px; }
+      .steps li strong { display: block; }
+    }
+  </style>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Juan Santos Oliveira">
+  <meta property="og:title" content="Consultoria em mídia paga e mensuração | Juan Santos Oliveira">
+  <meta property="og:description" content="Consultoria em mídia paga e mensuração: diagnóstico de campanhas, organização de eventos de conversão e leitura de dados com Google Ads, Meta Ads, GA4 e GTM.">
+  <meta property="og:url" content="https://yuichisadog.github.io/portfolio-juan/consultoria.html">
+  <meta property="og:image" content="https://yuichisadog.github.io/portfolio-juan/assets/mensuracao.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image:width" content="1000">
+  <meta property="og:image:height" content="562">
+  <meta property="og:image:alt" content="Ilustracao conceitual de mensuracao">
+  <meta name="twitter:title" content="Consultoria em mídia paga e mensuração | Juan Santos Oliveira">
+  <meta name="twitter:description" content="Consultoria em mídia paga e mensuração: diagnóstico de campanhas, organização de eventos de conversão e leitura de dados com Google Ads, Meta Ads, GA4 e GTM.">
+  <meta name="twitter:image" content="https://yuichisadog.github.io/portfolio-juan/assets/mensuracao.jpg">
+  <meta name="twitter:image:alt" content="Ilustracao conceitual de mensuracao">
+
+<style>
+:root { --paper:#f5f5f7; --paper-2:#fff; --ink:#1d1d1f; --ink-soft:#424245; --muted:#56565c; --accent:#0066cc; --rule:#d2d2d7; --rule-strong:#b8b8be; --sans:Inter,Arial,sans-serif; --serif:Inter,Arial,sans-serif; --max:1024px; }
+body { background:#f5f5f7; color:#1d1d1f; font-family:Inter,Arial,sans-serif; }
+h1,h2,h3,h4,.brand { font-family:Inter,Arial,sans-serif; font-weight:600; letter-spacing:-.025em; }
+header { background:rgba(245,245,247,.97); border-color:#d2d2d7; }
+.header-inner { min-height:56px; max-width:1024px; }
+a:focus-visible,button:focus-visible,summary:focus-visible { outline:3px solid #0071e3; outline-offset:4px; }
+.button { border-radius:980px; background:#0071e3; border-color:#0071e3; color:#fff !important; padding:11px 23px; }
+.button:hover { background:#0077ed; border-color:#0077ed; }
+.button.secondary,.button.secondary-contact { border-color:#0066cc; color:#0066cc !important; background:transparent; }
+.button.secondary:hover,.button.secondary-contact:hover { background:#0066cc; color:#fff !important; }
+.hero { border:0; padding:72px 0; }
+.hero-grid { display:flex; flex-direction:column; align-items:center; gap:36px; text-align:center; }
+.hero h1 { max-width:850px; font-size:clamp(38px,5vw,56px); line-height:1.07; font-weight:600; margin-left:auto; margin-right:auto; }
+.hero h1 span { font-style:normal; color:inherit; }
+.hero-lead { max-width:760px; margin-left:auto; margin-right:auto; font-size:clamp(19px,2.3vw,25px); line-height:1.3; }
+.hero-actions,.hero-pills { justify-content:center; }
+.hero-portrait-wrap { max-width:340px; margin:0 auto; }
+.hero-portrait-card img { border-radius:24px; filter:none; }
+.portrait-badge { text-align:center; border:0; }
+.section-cases,.section-method,.section-work,.section-pathways,.section-about,.section-contact { border-color:#d2d2d7; }
+.section-title { font-weight:600; }
+.story .cover img { filter:none; }
+.story .cover,figure img,.case-image { border-radius:14px; }
+.story::before,.step-num,.portrait-badge strong,.about-grid p { font-family:Inter,Arial,sans-serif; }
+.section-kicker,.eyebrow,.label { color:#0066cc; }
+.nav .cta,.story-link,.work a,.pathway a { color:#0066cc; }
+@media(max-width:720px){ .hero {padding:48px 0;} .hero-portrait-wrap{max-width:260px;} }
+@media(prefers-reduced-motion:reduce){ *,*::before,*::after{scroll-behavior:auto !important;transition:none !important;animation:none !important;} }
+</style>
+
 </head>
 <body>
   <header>
     <div class="header-inner">
-      <a class="brand" href="index.html">Juan Santos<span>Mídia paga e mensuração</span></a>
+      <a class="brand" href="index.html">juan<span>Santos Oliveira</span></a>
       <nav class="nav" aria-label="Principal">
         <a href="index.html">Início</a>
         <a href="#escopo">Escopo</a>
@@ -89,47 +275,73 @@
       </nav>
     </div>
   </header>
+
   <main>
     <section class="hero">
-      <a class="back" href="index.html">← Voltar ao portfólio</a>
-      <h1>Consultoria em mídia paga e mensuração</h1>
-      <p>Apoio a equipes e empresas que querem organizar campanhas, eventos de conversão e a leitura dos dados, com decisões acompanhadas passo a passo e sem promessas de resultado.</p>
-    </section>
-
-    <section class="section" id="escopo">
-      <h2 class="label">O que posso fazer</h2>
-      <div class="grid">
-        <article class="card"><h3>Diagnóstico de campanhas</h3><p>Revisão da estrutura de Google Ads e Meta Ads, objetivos, públicos, orçamentos e rotina de acompanhamento, com pontos de atenção e sugestões priorizadas.</p></article>
-        <article class="card"><h3>Mensuração e eventos</h3><p>Organização de eventos de conversão em GA4 e Google Tag Manager, conferência de dados e alinhamento do que cada plataforma de anúncios consegue medir.</p></article>
-        <article class="card"><h3>Leitura de dados e rotina</h3><p>Apoio na criação de relatórios, indicadores e rotinas de análise, inclusive com automações simples em Python, sempre com revisão humana.</p></article>
+      <div class="container">
+        <a class="back" href="index.html">← Voltar ao portfólio</a>
+        <h1>Consultoria em mídia paga e mensuração</h1>
+        <p>Apoio a equipes e empresas que querem organizar campanhas, eventos de conversão e a leitura dos dados, com decisões acompanhadas passo a passo e sem promessas de resultado.</p>
       </div>
     </section>
 
-    <section class="section white" id="processo">
-      <h2 class="label">Como funciona</h2>
-      <ol class="steps">
-        <li><strong>Conversa inicial</strong>Entendo o negócio, o objetivo e o que já foi feito.</li>
-        <li><strong>Análise</strong>Examino contas, eventos e dados disponíveis.</li>
-        <li><strong>Recomendações</strong>Apresento prioridades e o motivo de cada uma.</li>
-        <li><strong>Acompanhamento</strong>Apoio a equipe na implementação, conforme combinado.</li>
-      </ol>
+    <section class="section" id="escopo">
+      <div class="container">
+        <h2 class="label">O que posso fazer</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Diagnóstico de campanhas</h3>
+            <p>Revisão da estrutura de Google Ads e Meta Ads, objetivos, públicos, orçamentos e rotina de acompanhamento, com pontos de atenção e sugestões priorizadas.</p>
+          </article>
+          <article class="card">
+            <h3>Mensuração e eventos</h3>
+            <p>Organização de eventos de conversão em GA4 e Google Tag Manager, conferência de dados e alinhamento do que cada plataforma de anúncios consegue medir.</p>
+          </article>
+          <article class="card">
+            <h3>Leitura de dados e rotina</h3>
+            <p>Apoio na criação de relatórios, indicadores e rotinas de análise, inclusive com automações de processos, sempre com revisão humana.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="processo">
+      <div class="container">
+        <h2 class="label">Como funciona</h2>
+        <ol class="steps">
+          <li><strong>Conversa inicial</strong>Entendo o negócio, o objetivo e o que já foi feito.</li>
+          <li><strong>Análise</strong>Examino contas, eventos e dados disponíveis.</li>
+          <li><strong>Recomendações</strong>Apresento prioridades e o motivo de cada uma.</li>
+          <li><strong>Acompanhamento</strong>Apoio a equipe na implementação, conforme combinado.</li>
+        </ol>
+      </div>
     </section>
 
     <section class="section">
-      <h2 class="label">Boas práticas</h2>
-      <p class="note">Os resultados dependem do mercado, da oferta, do orçamento e da qualidade dos dados. Por isso, o escopo e o formato de trabalho são definidos em conversa, depois de entender o contexto de cada projeto.</p>
+      <div class="container">
+        <h2 class="label">Boas práticas</h2>
+        <p class="note">Os resultados dependem do mercado, da oferta, do orçamento e da qualidade dos dados. Por isso, o escopo e o formato de trabalho são definidos em conversa, depois de entender o contexto de cada projeto.</p>
+      </div>
     </section>
 
     <section class="contact" id="contato">
-      <h2>Vamos conversar sobre o seu projeto?</h2>
-      <p>Conte brevemente seu desafio de mídia, mensuração ou operação. Respondo por e-mail.</p>
-      <a class="button" href="mailto:juan.jso2000@gmail.com?subject=Projeto%20de%20marketing">Enviar e-mail</a>
-      <a class="button secondary" href="https://www.linkedin.com/in/juan-s-oliveira">Ver LinkedIn</a>
+      <div class="container">
+        <div class="contact-box">
+          <h2>Vamos conversar sobre o seu projeto?</h2>
+          <p>Conte brevemente seu desafio de mídia, mensuração ou operação.</p>
+          <a class="button" href="https://wa.me/5551999567153?text=Ol%C3%A1%2C%20Juan%21%20Gostaria%20de%20conversar%20sobre%20um%20projeto%20de%20marketing.">Conversar pelo WhatsApp</a>
+          <a class="button secondary" href="mailto:juan.jso2000@gmail.com?subject=Projeto%20de%20marketing">Enviar e-mail</a>
+          <a class="button secondary" href="https://www.linkedin.com/in/juan-s-oliveira">Ver LinkedIn</a>
+        </div>
+      </div>
     </section>
   </main>
+
   <footer>
-    <span>© Juan Santos Oliveira · Porto Alegre, RS</span>
-    <span><a href="index.html">Portfólio</a><a href="https://www.linkedin.com/in/juan-s-oliveira">LinkedIn</a><a href="https://github.com/yuichisadog">GitHub</a></span>
+    <div class="footer-inner">
+      <span>© Juan Santos Oliveira · Porto Alegre, RS</span>
+      <span><a href="index.html">Portfólio</a><a href="https://www.linkedin.com/in/juan-s-oliveira">LinkedIn</a><a href="https://github.com/yuichisadog">GitHub</a></span>
+    </div>
   </footer>
 </body>
 </html>
