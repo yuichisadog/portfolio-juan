@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f3f0e9">
   <title>Juan Santos Oliveira | Mídia paga, mensuração e automação</title>
-  <meta name="description" content="Conheça o portfólio de Juan Santos Oliveira em Google Ads, Meta Ads, mensuração e automação de marketing.">
+  <meta name="description" content="Conheça o portfólio de Juan Santos Oliveira em Google Ads, Meta Ads, mensuração, automação e produção de vídeos com IA.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
@@ -293,7 +293,7 @@
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Juan Santos Oliveira">
   <meta property="og:title" content="Juan Santos Oliveira | Mídia paga, mensuração e automação">
-  <meta property="og:description" content="Conheça o portfólio de Juan Santos Oliveira em Google Ads, Meta Ads, mensuração e automação de marketing.">
+  <meta property="og:description" content="Conheça o portfólio de Juan Santos Oliveira em Google Ads, Meta Ads, mensuração, automação e produção de vídeos com IA.">
   <meta property="og:url" content="https://yuichisadog.github.io/portfolio-juan/">
   <meta property="og:image" content="https://yuichisadog.github.io/portfolio-juan/assets/diagnostico.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -301,7 +301,7 @@
   <meta property="og:image:height" content="562">
   <meta property="og:image:alt" content="Ilustracao conceitual de planejamento">
   <meta name="twitter:title" content="Juan Santos Oliveira | Mídia paga, mensuração e automação">
-  <meta name="twitter:description" content="Conheça o portfólio de Juan Santos Oliveira em Google Ads, Meta Ads, mensuração e automação de marketing.">
+  <meta name="twitter:description" content="Conheça o portfólio de Juan Santos Oliveira em Google Ads, Meta Ads, mensuração, automação e produção de vídeos com IA.">
   <meta name="twitter:image" content="https://yuichisadog.github.io/portfolio-juan/assets/diagnostico.jpg">
   <meta name="twitter:image:alt" content="Ilustracao conceitual de planejamento">
 
@@ -334,6 +334,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:3px solid #
 .nav .cta,.story-link,.work a,.pathway a { color:#0066cc; }
 @media(max-width:720px){ .hero {padding:48px 0;} .hero-portrait-wrap{max-width:260px;} }
 @media(prefers-reduced-motion:reduce){ *,*::before,*::after{scroll-behavior:auto !important;transition:none !important;animation:none !important;} }
+
+/* Vídeos */
+.section-videos { padding: clamp(56px, 8vw, 104px) 0; border-bottom: 1px solid var(--rule); }
+.video-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:28px 24px; }
+.video-card { margin:0; }
+.video-card video { display:block; width:100%; aspect-ratio:9/16; object-fit:cover; background:#000; border-radius:18px; }
+.video-card figcaption { padding-top:14px; }
+.video-card .category { display:block; margin-bottom:6px; }
+.video-card h3 { font-size:21px; line-height:1.25; margin-bottom:6px; }
+.video-card p { margin:0; color:var(--ink-soft); font-size:15px; }
+@media(max-width:860px){ .video-grid{grid-template-columns:repeat(2,minmax(0,1fr));} }
+@media(max-width:560px){ .video-grid{grid-template-columns:1fr;} .video-card{max-width:360px;margin:0 auto;width:100%;} }
 </style>
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-YCZJ3N8ZMM"></script>
@@ -346,6 +358,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:3px solid #
       <nav class="nav desktop-nav" aria-label="Navegação principal">
         <a href="#inicio">Início</a>
         <a href="#cases">Cases</a>
+        <a href="#videos">Vídeos</a>
         <a href="#metodo">Método</a>
         <a href="#atuacao">Atuação</a>
         <a href="consultoria.html">Consultoria</a>
@@ -357,6 +370,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:3px solid #
         <nav class="nav" aria-label="Navegação móvel">
           <a href="#inicio">Início</a>
           <a href="#cases">Cases</a>
+        <a href="#videos">Vídeos</a>
           <a href="#metodo">Método</a>
           <a href="#atuacao">Atuação</a>
           <a href="consultoria.html">Consultoria</a>
@@ -435,6 +449,81 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:3px solid #
               <span class="story-link">Ler estudo de caso →</span>
             </div>
           </a>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section-videos" id="videos">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Vídeos e criativos</span>
+            <h2 class="section-title">Produção de vídeo com IA, do roteiro à publicação</h2>
+            <p class="section-sub">Canais e projetos reais em que cuido de roteiro, direção, geração, edição, legenda e publicação. Clique para assistir.</p>
+          </div>
+        </div>
+        <div class="video-grid">
+          <figure class="video-card">
+            <video controls preload="none" playsinline poster="assets/videos/caio-criativo.jpg" aria-label="Teu anúncio dá pra entender?">
+              <source src="assets/videos/caio-criativo.mp4" type="video/mp4">
+            </video>
+            <figcaption>
+              <span class="category">Caio | IA e Mídia Paga</span>
+              <h3>Teu anúncio dá pra entender?</h3>
+              <p>Apresentador virtual em vídeo curto sobre clareza de criativo, com roteiro, legenda e edição pensados para retenção.</p>
+            </figcaption>
+          </figure>
+          <figure class="video-card">
+            <video controls preload="none" playsinline poster="assets/videos/caio-duplicidade.jpg" aria-label="2 compras, 1 pedido">
+              <source src="assets/videos/caio-duplicidade.mp4" type="video/mp4">
+            </video>
+            <figcaption>
+              <span class="category">Caio | IA e Mídia Paga</span>
+              <h3>2 compras, 1 pedido</h3>
+              <p>Conteúdo sobre duplicidade de conversão: o problema de mensuração explicado em 27 segundos.</p>
+            </figcaption>
+          </figure>
+          <figure class="video-card">
+            <video controls preload="none" playsinline poster="assets/videos/one-job-automated.jpg" aria-label="Automação com aprovação humana">
+              <source src="assets/videos/one-job-automated.mp4" type="video/mp4">
+            </video>
+            <figcaption>
+              <span class="category">One Job Automated</span>
+              <h3>Automação com aprovação humana</h3>
+              <p>Canal em inglês sobre automação para pequenos negócios, com personagem, interface na tela e narração.</p>
+            </figcaption>
+          </figure>
+          <figure class="video-card">
+            <video controls preload="none" playsinline poster="assets/videos/dione-tryon.jpg" aria-label="Try-on de produto com IA">
+              <source src="assets/videos/dione-tryon.mp4" type="video/mp4">
+            </video>
+            <figcaption>
+              <span class="category">Dione Store</span>
+              <h3>Try-on de produto com IA</h3>
+              <p>Vídeo de produto a partir de fotos reais da peça, com modelo virtual, narração e chamada para a sacolinha.</p>
+            </figcaption>
+          </figure>
+          <figure class="video-card">
+            <video controls preload="none" playsinline poster="assets/videos/apto-motion.jpg" aria-label="Kit de banheiro, versão motion">
+              <source src="assets/videos/apto-motion.mp4" type="video/mp4">
+            </video>
+            <figcaption>
+              <span class="category">Apto em Ordem</span>
+              <h3>Kit de banheiro, versão motion</h3>
+              <p>Conteúdo de afiliado em motion design: medida na tela, limite real do produto e narração cronometrada.</p>
+            </figcaption>
+          </figure>
+          <figure class="video-card">
+            <video controls preload="none" playsinline poster="assets/videos/apto-veo.jpg" aria-label="Kit de banheiro, versão vídeo">
+              <source src="assets/videos/apto-veo.mp4" type="video/mp4">
+            </video>
+            <figcaption>
+              <span class="category">Apto em Ordem</span>
+              <h3>Kit de banheiro, versão vídeo</h3>
+              <p>O mesmo produto em vídeo gerado, para comparar formato, retenção e clique entre as duas versões.</p>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
